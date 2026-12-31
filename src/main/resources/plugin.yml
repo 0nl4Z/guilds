@@ -1,0 +1,17 @@
+name: Gildie
+version: 1.1.0
+main: pl.gildie.GildiePlugin
+api-version: '26.3'
+description: Gildie z bankiem, domem i czatem
+softdepend: [Vault, Ekonomia, Rangi]
+
+commands:
+  g:
+    description: Gildie
+    usage: /g pomoc
+    aliases: [gildia]
+    permission: gildie.uzywaj
+
+permissions:
+  gildie.uzywaj:
+    default: true
